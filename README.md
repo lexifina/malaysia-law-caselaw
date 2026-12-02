@@ -13,5 +13,5 @@ Protected cases are not included (`data/excluded.csv`): family, divorce, marriag
 and guardianship matters; cases about children; sexual offences; and domestic violence, judged from the case
 number, catchwords, parties and the first pages of the text.
 
-This repository is private. The judgments are reproduced from the Judiciary of Malaysia's public portal with that
+The judgments are reproduced from the Judiciary of Malaysia's public portal with that
 attribution; the Judiciary does not endorse this repository.
