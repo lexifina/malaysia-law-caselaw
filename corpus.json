@@ -1,0 +1,11 @@
+{
+  "path": "malaysia/national/caselaw",
+  "name": "Malaysia: case law",
+  "language": "en, ms",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "my/national/caselaw",
+  "coverage": "10,518 grounds of judgment of the Federal Court, Court of Appeal, High Courts, Sessions Courts and Magistrates' Courts of Malaysia as the Judiciary publishes them on its e-Judgment portal, one file and one commit each, dated the day of decision",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
