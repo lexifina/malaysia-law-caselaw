@@ -1,0 +1,5 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The judgments are official texts of the courts of Malaysia, taken from the Judiciary of Malaysia's public e-Judgment portal, https://ejudgment.kehakiman.gov.my (each file and commit names the document it was read from under `url`/`Source:`). The Judiciary publishes them for anyone to read free of charge and states no reuse licence for them. They are reproduced with that attribution; the Judiciary does not endorse this repository.
+
+Lexifina publishes the judgments unchanged, for free, non-commercial public access, with the source named, and leaves out protected matters (see README). Read the original for anything that matters. Anyone affected by a judgment here, or the Judiciary, can ask for it to be removed by opening an issue.
